@@ -1,1 +1,1 @@
-Welcome to the robotica-lab-15125 wiki!
+¡Bienvenido a la Wiki de Laboratorio de Róbotica 15125!
