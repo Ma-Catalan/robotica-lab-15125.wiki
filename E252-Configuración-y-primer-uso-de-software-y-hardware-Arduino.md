@@ -26,13 +26,14 @@
 > **Nota:** _Debido a una limitada cantidad de materiales disponibles en el laboratorio, la experiencia se realizó en parejas, realizando esta sesión experimental **Joaquín González** y **Macarena Catalán**._</p>
 
 ## 1. Instalación del entorno de trabajo Arduino
-<p align="justify">Debemos descargar e instalar el entorno de desarrollo de Arduino (IDE), y comprobar que está correctamente configurado. Para ello vamos a la página de descarga: http://arduino.cc/en/main/software.
+
+Debemos descargar e instalar el entorno de desarrollo de Arduino (IDE), y comprobar que está correctamente configurado. Para ello vamos a la página de descarga: http://arduino.cc/en/main/software.
 1. Se debe buscar y descargar la versión más reciente del IDE (Entorno de desarrollo de Arduino), que actualmente corresponde a la versión 1.8.10. 
 1. Seleccionar la versión correspondiente a nuestro sistema operativo (Existen versiones para Windows, Mac OS y Linux) y descargar, dependiendo del sistema operativo, el tamaño del archivo a descargar puede ser desde 93 a 200 MB.
 1. Una vez finalizada la descarga, ejecutar el archivo descargado como administrador y seguir las instrucciones que se indican para su instalación. En caso de desconocer qué significan las distintas configuraciones que se muestran al instalar, realizar la instalación con las opciones por defecto.
 1. Al cabo de unos minutos finalizará la instalación, y en el área de trabajo del equipo aparecerá el icono de Arduino.
 
-> **Nota:** _Debido a las dificultades técnicas presentes en la Universidad con respecto a la conexión a internet, se espera que este paso se realizara de manera individual por cada alumno, llegando a la sesión práctica con el programa y configuraciones ya realizadas._</p>
+> **Nota:** _Debido a las dificultades técnicas presentes en la Universidad con respecto a la conexión a internet, se espera que este paso se realizara de manera individual por cada alumno, llegando a la sesión práctica con el programa y configuraciones ya realizadas._
 
 ## 2. Desarrollo de circuito electrónico
 <p align="justify">En la actividad relacionada a los circuitos electrónicos, se propuso el desarrollo de dos circuitos básicos, el primero consiste en el ensamblado de un circuito simple compuesto de un LED y una Resistencia sobre la protoboard y el segundo, con la adición de un potenciómetro al circuito antes mencionado. 
@@ -118,4 +119,4 @@ La mayoría de los fabricantes recomiendan 10 mA para los diodos azules de 430 n
 En el siguiente <a href="https://www.inventable.eu/medir-tension-led/">LINK</a> se encuentra perfectamente detallado y de manera simple el procedimiento para medir la tensión de un LED común.
 ***
 
-# 5.Análisis y conclusiones
+# 5. Análisis y conclusiones
