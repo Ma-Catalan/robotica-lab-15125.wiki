@@ -76,10 +76,38 @@ Luego, procedemos a editar dos programas que Arduino trae a modo de ejemplos bá
 <p align="center">Para revisar el código completo: <a href="https://github.com/Ma-Catalan/robotica-lab-15125/commit/caaebee02b0dfe13f72db224420d37f057f7a195#diff-d38fc1f1040506e4d04e53ec3e99bdfc"> LINK</a></p>
 
 3. Finalmente, se debe dar click en **Programa**, luego **Verificar/Compilar** que nos indica si el programa tiene algún error en su código y por último, si el programa está correcto, se debe dar click en **Programa** nuevamente pero ésta vez en **Subir**, lo que enviará nuestro programa a la placa Arduino.
-***
-
-# 4. ¿Cómo Funciona un LED?
 
 ***
 
-# 5. Análisis y Conclusiones
+# 4. LED (Light Emitting Diode)
+
+## A. Qué es un LED
+Un **LED**, acrónimo de “Light Emitting Diode”, o diodo emisor de luz de estado sólido, constituye un tipo especial de semiconductor, cuya característica principal es convertir en luz la corriente eléctrica de bajo voltaje que atraviesa su chip. Desde el punto de vista físico un LED común se presenta como un bulbo miniaturizado, carente de filamento o de cualquier otro tipo de elemento o material peligroso, con la ventaja sobre otras tecnologías que no contamina el medio ambiente.
+
+1. <p align="justify">En la actualidad los nuevos materiales desarrollados por los investigadores han permitido que se puedan reproducir todos los colores del espectro electromagnético visibles al ojo humano incluyendo el blanco, y los no visibles como el infrarrojo (IR) y el ultravioleta (UV), dependiendo principalmente del material semiconductor que se haya empleado en su fabricación. Al mismo tiempo se ha incrementado en varias veces la eficiencia lumínica de los LEDs.
+
+2. Todos los diodos LEDs poseen una construcción sólida. La principal característica que los diferencia de otras fuentes de luz es que no poseen filamento ni partes frágiles de vidrio, lo que les permite absorber vibraciones extremas y golpes sin llegar a romperse ni estropearse. 
+
+3. El chip emisor de luz es la parte principal de un LED y se encuentra encerrado en una envoltura o cápsula de resina epoxi transparente o también tintada del mismo color de la luz que emiten, pudiendo tener formas y tamaños diferentes. Desde el mismo chip que se encuentra encerrado en el interior de la cápsula parten dos terminales que atraviesan su base y salen al exterior para que se puedan conectar a un circuito eléctrico de corriente directa (C.D.), de forma tal que el LED quede polarizado directamente. Cuando el LED es nuevo, el terminal más corto corresponde al polo negativo (–) del chip, mientras el más largo corresponde al polo positivo (+).</p>
+
+## B. Partes que componen un LED
+Las Partes que componen un LED común se pueden apreciar en la siguiente imagen, poseen 4 componentes básicos en su estructura:
+<p align="center">
+<img src="http://www.tecnicasei.com/wp-content/uploads/2014/06/como_funciona_LED2.gif" width="500" height="300"></p>
+
+* Material emisor semiconductor, montado en un chip-reflector. Este material determina el color de la luz.
+* Los postes conductores (cátodo y ánodo).
+* El cable conductor que une los dos polos.
+* Un lente que protege al material emisor del LED y determina el haz de la luz. Éstos poseen polaridad (siendo el ánodo el terminal positivo y el cátodo el terminal negativo), por lo que funcionan únicamente al ser polarizados en directo.
+
+## C. Cómo funciona un LED
+<p align="justify">Cuando la electricidad pasa a través de un diodo, los átomos de uno de los materiales (contenido en un chip-reflector) son excitados a un mayor nivel. Los átomos en el primer material retienen mucha energía y requieren liberarla. Esta energía libera electrones al segundo material dentro del chip-reflector y, durante esta liberación, se produce la luz.
+
+En otras palabras, la electroluminiscencia se da cuando, estimulados por un diferencial de voltaje, las cargas eléctricas negativas (electrones) y las cargas eléctricas positivas, al combinarse entre sí, dan como resultado la liberación de energía en forma de fotones.
+
+Esto tiene como resultado una generación de luz mucho más eficiente ya que la conversión energética se da con mucho menos pérdida en forma de calor, como sí ocurre con las bombillas incandescentes tradicionales.</p>
+
+En el siguiente <a href="https://www.inventable.eu/medir-tension-led/">LINK</a> se encuentra perfectamente detallado y de manera simple el procedimiento para medir la tensión de un LED común.
+***
+
+# 5.Análisis y conclusiones
