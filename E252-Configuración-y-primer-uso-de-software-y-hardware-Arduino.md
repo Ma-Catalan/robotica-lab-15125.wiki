@@ -65,16 +65,17 @@ Luego, procedemos a editar dos programas que Arduino trae a modo de ejemplos bá
 
 1. La modificación del programa **Blink** definiendo una variable **int Led= 13;** para que en caso de ser necesario cambiarlo, no se deba modificar todo el código sino que únicamente esa línea.</p>
 <p align="center">
-<img src="https://lh3.googleusercontent.com/wPdngYnvlfqHWW6z9atgP9Ndyi2vesAjylEQ9HTc-4nZN5d71bqf7R6ELMMh6E7k-M_OZjEC68KezX40aIG44o70WR5Dji5Ubxvea3jFkLG_IsOWbMnTMga8hUG8jO78uLL2znHrDwQJlWXaoMCyMEdAOg0Cqyj_CBlvh80lXPwcQHAS0hV5JfcNnehwfGgeZAaYtaPvfysUpsQsEQ3KtstJ9HW4LBF2OrrKZxMjYpePWWvz_u2GevRi_l6IvVvxmZMRfOyZuZpULGaQAoSI6OcsNu5AlzHQZH9WfLZkbW86MEa7cqjaGz04OgHdr97H9M-0suVtE9SMP7d5CqxhvWDM-lpblpIfPb8_EMg_5MbBlVVXaj2gki41cMllaHGwsWiFgFAXkTjYeDDknP5wVycVD6CrkVnbr0WtBE2NAvYciUCz4ACqIR8RwFevx_bmMqbKBJCd6LeSpyrxEhKOrpw06IcHq3P-y80PeNziIiJ_Wkx1K5GPiD0VjJlcXTfg1I1lGkud-ngEPvLsE8wftoLZAZa8B1zQZ31O6WV5B_BMKwvRxyqSAsuQxHKdUlEVmNBh8vSQiqtdBG5y_vZrCh37s_7TL01kOY_pxfy20enK6pJ2Lw_PxhRr2jPziYmXT2cQ7N6veHY_SEEtaQIgtS6vbB6uydv79FukR220ruF8iu5A14Ecag"></p>
+<img src="https://lh3.googleusercontent.com/QS6mN-150P951RFed6WV0pVRJYa6YrnDd2y9LCeSoEMsoq8ll5JRZkMioahIEi_OM-bXpTxWgIKLY2m_4ORs4LTtReTRvhEx6_JWgSq1Hza7Amek_n_cYxIpxrpcQ01T5b51jufAlBm1jNIJ_5o1HG0I15JyHvw3b-HDtwtyb00MVRvnJn4daJWcNgcSFXgBSsRXZ5F9CRxROKZHXIhMVOTMz-7zOzCOhpjqjdUialY-3Vmn9JRGTWshsFzCuyZOH4AXA4SiiMSJcR1JLFUI9UFyH1VnA4qDUC_y9d9oRYt_tqCza20mOzDEr8VuXCZMo8mmPTuazzk7cgvorlZCfVN1qdHQoE0PCb-UmCwTZtrIjViWcadazrycRZD3k4dH1wjrtLei9sISNELbTWNw4LWIcKof42jJjj8cgVsqb3Re5jporl0NY5co9pDJ4auPmjauAl9_tYPUl2rYjXxtueOdTkJCIKdEW9qzBa8YJsoExTzDNMTvCwEG3peD88502lzqPSazXEVFJ7y-o8vnexrpPyOrN735mriRpANVdt7dnaMGbsPLxTpg5J0o2l2AJyAcy5vmQoHt4UmbLltrtmr0xG577ypmcWcPYaEzhxY6sVyRY6FTsqAzjP-k4TIpH4zpr4c8OlRwguDPLsX51mXsBAo4w9uGE8XxG4-61gsjMJaDOpudsw"></p>
 
-<p align="center">Para revisar el código completo: LINK</p>
+<p align="center">Para revisar el código completo: <a href="https://github.com/Ma-Catalan/robotica-lab-15125/commit/9b4e9ea2cff7ddeb6e1b0e53117ee1aa36ee15bb#diff-e49d427c75b655988bd265d48a31a0b6"> LINK</a></p>
 
-2. La modificación del programa **Blink** definiendo una variable **int Led= 13;** para que en caso de ser necesario cambiarlo, no se deba modificar todo el código sino que únicamente esa línea.
+2. La modificación del programa **Blink** para que el tiempo que se mantiene el LED encendido o apagado se vaya incrementando en cada ciclo a razón de **i**, para esto se utiliza la función **For** que repite el ciclo para un **i** desde 1 hasta 11, por lo que en cada etapa se incrementa en 100*i segundos:
 <p align="center">
 <img src="https://lh3.googleusercontent.com/8hCZStTpL2Km5xf4nWIiSNdgX1xC7Bn5wY71Td83FxM__yOUyLA1I7-IbgGN9GQci9k4K5YXYmspf9nre5B9qu9wZ0icd13gLOKlhwg1xo0rHFImBxPrQq2auIeAd5yA1iwloMflG4bWVwqA8bonZa_bwee_ZW5jx4UB6scoMTyFXHhcN_tTmcbR5DRBIMTujqNn9FvnjGKMilRh0HS_3KqXO-JoQ5voOJJiZrAj_v2uQ1Z05cmZCyzS5HylnZtHkZ8ka-tEA-fmT3efh5D8CcnhxhRuwzZNSrtjk9dxmajkGC-mGLvWwgHyXmlbyHHddRmmI3rola4rK231HS9Kn-l3RddeueFE_w7_pVm-mU6-FafPPesrfskh72YrKROSK8NF3cYuvGQGcbh0rZSt2C3MPZnghW7aP3OkEoWclrgemEvllXPpIzCsz9OP9hYKRJqtrLirToBJP6dwRwbvjRC3YGJwULqOeX-TwJ5Xmsahu9-dCvEJP_GKNTd3-JkCrnt7n3qa8Yror6UX4GPUfH9qzxhF16VPIGdTRcHuU2gC46dOTzY57agEvc2E65JBbYm-k-8-MxkCfGKH5W9_jpElEifeLz57cNopV3RLb7j6-qOzTfHr0mEiSXlZx4S_tAWzau3xAmLEAyBNR6cFMTe9CSmF6cBwN0qOEpc4hZHrwOb2lb31Lg"></p>
 
-<p align="center">Para revisar el código completo: LINK </p>
+<p align="center">Para revisar el código completo: <a href="https://github.com/Ma-Catalan/robotica-lab-15125/commit/caaebee02b0dfe13f72db224420d37f057f7a195#diff-d38fc1f1040506e4d04e53ec3e99bdfc"> LINK</a></p>
 
+3. Finalmente, se debe dar click en **Programa**, luego **Verificar/Compilar** que nos indica si el programa tiene algún error en su código y por último, si el programa está correcto, se debe dar click en **Programa** nuevamente pero ésta vez en **Subir**, lo que enviará nuestro programa a la placa Arduino.
 ***
 
 # 4. ¿Cómo Funciona un LED?
