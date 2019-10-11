@@ -107,6 +107,14 @@ En otras palabras, la electroluminiscencia se da cuando, estimulados por un dife
 
 Esto tiene como resultado una generación de luz mucho más eficiente ya que la conversión energética se da con mucho menos pérdida en forma de calor, como sí ocurre con las bombillas incandescentes tradicionales.</p>
 
+## D. Potencia de trabajo de un LED
+Siempre hay variaciones entre las composiciones de los diodos, e incluso pequeñas entre diodos de la misma clase, pero en general, la caída de voltaje depende del color y del brillo del led. La siguiente tabla muestra las caídas de voltaje de varias clases de led.
+
+<p align="center">
+<img src="https://lh3.googleusercontent.com/lupWPucs_HHNxt142HwaCKZw_SwgiWIkylRqRBRPn1DbIkz471rO-NgWAh72vIgjqcVOkL3UOzuOgn7HH9qKHYeeH9oW9VM7NMmiMEEKsmTtFBebDNfYVY3dNA_wKxqZp1eeoT63ebqVU6jKHVRpbKqJtRrxoVZEbCAjy3HlyQTY4fqcUG05rhRRJ3mdtlLRl1sNq3oIlYsMxU8NDlcr2MYzME22MxoU5313MMdZZ4FlkH3CGEvuUsfpH6wm14rI8FGYvhpjwGbYFln5cpp9OGAR0xZZpKsi43yVUzmY81ETVojnsuDcwpNCZhP0ZyWKC8Q_XdyniFImYDIboLSR1_-ALkr2V2wM_M2FwucDFaptrgdHsycBc9M3trqjVloxJ-B5EzRoC7DHO538llaV7jFdGycib3PVijQwQqj85SNiPo3o8RNiU6rR5JiEvP007yaj1ragx5EuabRSNg2o3tu9TBHSygu8mZ166X561uheZRMnUv9ijab4VQdidWM9aKEoh4-0MHbsOmtgni3PNzH8ErNluGyQqtCoZ9UskfVgTIjoseKcNNwPXXazF2Nh-RrchV13p6pSrosxjrkNuSFaJC41ywkerkIP7FdYF0Zy0tihScYC_Ul2VJ_V8qnJYHqslDWqOVkmqJgh6125JaBOAFl5qkRZXxgM-tvw2Z9FTlfCOuqF4A=w592-h207-no"></p>
+
+La mayoría de los fabricantes recomiendan 10 mA para los diodos azules de 430 nm, 12 mA para los tipos que funcionan con 3.4 voltios y 20 mA para los diodos de voltajes menores.
+
 En el siguiente <a href="https://www.inventable.eu/medir-tension-led/">LINK</a> se encuentra perfectamente detallado y de manera simple el procedimiento para medir la tensión de un LED común.
 ***
 
